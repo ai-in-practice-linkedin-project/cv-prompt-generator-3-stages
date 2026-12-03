@@ -4,6 +4,14 @@
 
 Prompts and staged prompt chain for generating a CV tailored to a job offer
 
+Prompts that produce a CV tailored to a job offer, mostly in Polish: `Prompt_Generator_CV` versions 1 to 14,
+including variants for GPT, and a staged prompt chain (offer map, plan, text budget, writer, assembly). The note that
+came with the files names the current chain, in `sources/original/_AKTUALNE_INSTRUKCJE/`: offer map v14, plan
+v22min, writer 3A v6min and assembly 3B v3min.
+
+The 63 original files are in `sources/original/`, unchanged, and indexed in
+[SOURCES.md](SOURCES.md). No version has been approved yet, so `versions/` and `deliverables/` hold no documents.
+
 Created from AI Chat Blueprint 0.4.0.
 
 ## Target LLM compatibility
