@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1 - 2026-12-22
+
+Approved the current staged CV prompt chain: four stage prompts, the text budget and the skill. Its frozen
+snapshot is `versions/v0.1/`; `deliverables/` holds the current copies.
+
 ## Unreleased
 
 ### Version delta

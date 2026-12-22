@@ -38,7 +38,7 @@ Every source fed to the LLM, whether it is a file in `sources/` or an external r
 | S30 | 0048_Prompt_CV_Budzet_Tekstu_v5_min.md | `sources/original/0048_Prompt_CV_Budzet_Tekstu_v5_min.md` | Not used in an approved version yet |
 | S31 | 0049_Prompt_CV_Etap2_Plan_v19min.md | `sources/original/0049_Prompt_CV_Etap2_Plan_v19min.md` | Not used in an approved version yet |
 | S32 | 0050_Prompt_CV_Etap3A_Writer_Budzet_v3_min.md | `sources/original/0050_Prompt_CV_Etap3A_Writer_Budzet_v3_min.md` | Not used in an approved version yet |
-| S33 | 0051_Prompt_CV_Budzet_Tekstu_v8_min.md | `sources/original/0051_Prompt_CV_Budzet_Tekstu_v8_min.md` | Not used in an approved version yet |
+| S33 | 0051_Prompt_CV_Budzet_Tekstu_v8_min.md | `sources/original/0051_Prompt_CV_Budzet_Tekstu_v8_min.md` | v0.1 |
 | S34 | 0052_Prompt_CV_Etap2_Plan_v22min.md | `sources/original/0052_Prompt_CV_Etap2_Plan_v22min.md` | Not used in an approved version yet |
 | S35 | 0053_Prompt_CV_Etap3A_Writer_Budzet_v6_min.md | `sources/original/0053_Prompt_CV_Etap3A_Writer_Budzet_v6_min.md` | Not used in an approved version yet |
 | S36 | 0054_Prompt_CV_Etap3B_Assembly_Budzet_v3_min.md | `sources/original/0054_Prompt_CV_Etap3B_Assembly_Budzet_v3_min.md` | Not used in an approved version yet |
@@ -61,10 +61,10 @@ Every source fed to the LLM, whether it is a file in `sources/` or an external r
 | S53 | 0072_Prompt_Generator_CV_v14_GPT_10kchars_CSS_locked (11).md | `sources/original/0072_Prompt_Generator_CV_v14_GPT_10kchars_CSS_locked (11).md` | Not used in an approved version yet |
 | S54 | 0073_Prompt_Generator_CV_v14_GPT_10kchars_CSS_locked (12).md | `sources/original/0073_Prompt_Generator_CV_v14_GPT_10kchars_CSS_locked (12).md` | Not used in an approved version yet |
 | S55 | 0074_Prompt_Generator_CV_v14_GPT_10kchars_CSS_locked (13).md | `sources/original/0074_Prompt_Generator_CV_v14_GPT_10kchars_CSS_locked (13).md` | Not used in an approved version yet |
-| S56 | Etap1_Mapa_oferty_AKTUALNA_v14.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap1_Mapa_oferty_AKTUALNA_v14.md` | Not used in an approved version yet |
-| S57 | Etap2_Plan_AKTUALNA_v22min.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap2_Plan_AKTUALNA_v22min.md` | Not used in an approved version yet |
-| S58 | Etap3A_Writer_AKTUALNA_v6min.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap3A_Writer_AKTUALNA_v6min.md` | Not used in an approved version yet |
-| S59 | Etap3B_Assembly_AKTUALNA_v3min.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap3B_Assembly_AKTUALNA_v3min.md` | Not used in an approved version yet |
+| S56 | Etap1_Mapa_oferty_AKTUALNA_v14.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap1_Mapa_oferty_AKTUALNA_v14.md` | v0.1 |
+| S57 | Etap2_Plan_AKTUALNA_v22min.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap2_Plan_AKTUALNA_v22min.md` | v0.1 |
+| S58 | Etap3A_Writer_AKTUALNA_v6min.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap3A_Writer_AKTUALNA_v6min.md` | v0.1 |
+| S59 | Etap3B_Assembly_AKTUALNA_v3min.md | `sources/original/_AKTUALNE_INSTRUKCJE/Etap3B_Assembly_AKTUALNA_v3min.md` | v0.1 |
 | S60 | README.txt | `sources/original/_AKTUALNE_INSTRUKCJE/README.txt` | Not used in an approved version yet |
 | S61 | Prompt_CV_Etap1_Mapa_oferty_v12.md | `sources/original/_z_folderu_03_Etap1_Mapa_oferty/Prompt_CV_Etap1_Mapa_oferty_v12.md` | Not used in an approved version yet |
 | S62 | Prompt_CV_Etap1_Mapa_oferty_v13.md | `sources/original/_z_folderu_03_Etap1_Mapa_oferty/Prompt_CV_Etap1_Mapa_oferty_v13.md` | Not used in an approved version yet |
