@@ -10,7 +10,11 @@ came with the files names the current chain, in `sources/original/_AKTUALNE_INST
 v22min, writer 3A v6min and assembly 3B v3min.
 
 The 63 original files are in `sources/original/`, unchanged, and indexed in
-[SOURCES.md](SOURCES.md). No version has been approved yet, so `versions/` and `deliverables/` hold no documents.
+[SOURCES.md](SOURCES.md). Version v0.1, approved on 2026-12-22, is the current chain: its frozen snapshot is in
+`versions/v0.1/` and the current copies are in `deliverables/`. It holds the four stage prompts (offer map v14, plan
+v22min, writer 3A v6min, assembly 3B v3min), the text budget `Prompt_CV_Budzet_Tekstu.md` and the skill
+`SKILL3G_Budzet_min.md`. The skill takes the text budget only from the file named `Prompt_CV_Budzet_Tekstu.md` and
+stops when that file is missing.
 
 Created from AI Chat Blueprint 0.4.0.
 

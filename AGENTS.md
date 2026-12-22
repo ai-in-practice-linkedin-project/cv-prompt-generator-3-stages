@@ -23,7 +23,8 @@ chains.
 ## Versioning protocol
 
 1. Write drafts in `drafts/`.
-2. A version is approved when the owner approves it.
+2. A version is approved when the owner approves it. A request from the owner to save a copy to GitHub approves the
+   documents in `drafts/` as the next version; do not ask for a separate approval.
 3. Numbering starts at v0.1. Each further approved version raises the minor number. The major number rises (v1.0)
    only when the owner declares a release.
 4. After approval: copy the drafts to `versions/vX.Y/`, add `VERSION_NOTES.md` there, record the version in
